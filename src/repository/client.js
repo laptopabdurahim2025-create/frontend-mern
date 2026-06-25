@@ -1,6 +1,6 @@
 import axios from "axios";
 
-export const baseDomain = "http://localhost:5000";
+export const baseDomain = "https://abdurahim.maktab16.uz";
 
 const client = axios.create({
   baseURL: baseDomain,
